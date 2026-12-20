@@ -31,7 +31,7 @@ A redação é a matéria que tende a puxar a média das notas para cima.
 
 ```text
 projeto/
-├── main.ipynb                             # Script principal de ETL e geração do HTML
+├── main.py                            # Script principal de ETL e geração do HTML
 ├── template_escolas.html                # Template base da interface web
 ├── escolas_rn.html                      # Página final gerada automaticamente
 └── microdados/
@@ -49,8 +49,7 @@ projeto/
 ### Passo a passo
 1. Clone este repositório para a sua máquina:
    ```bash
-   git clone https://github.com
-   cd M-dias-das-escolas-Enem-RN
+   git clone https://github.com/Danilo-TI/ranking-escolas-ENEM-RN
    ```
 2. Certifique-se de que os arquivos CSV estejam dentro da pasta `microdados/` com os nomes indicados na estrutura acima.
 3. Execute o script principal:
@@ -64,4 +63,4 @@ projeto/
 
 
 
-![Prévia do Ranking das Escolas](preview.png)
+
