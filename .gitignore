@@ -1,0 +1,12 @@
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache do Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Arquivos temporários do VS Code e Linux
+.vscode/
+*~
